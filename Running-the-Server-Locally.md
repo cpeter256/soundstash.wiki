@@ -7,9 +7,12 @@ and browse to `http://localhost:8000`.
 
 # Dependencies
 - python3
-- django (latest stable version)
+- various python packages .. full list located at `soundstash/documentation/devel/python-libs.txt`
 
-TODO not actually listing deps here; unmanageable
+With `pip` you should be able to install these python packages as follows
+``` sh
+$ pip install -r soundstash/documentation/devel/python-libs.txt
+```
 
 ## Note on Installing Python Packages
 You may be interested in setting up a virtual environment, especially since you probably already have python & its various libs on your system already.
@@ -27,7 +30,7 @@ Your workflow will look like
 ```
 $ python -m venv <your-virtual-env> # this is a one-time step
 $ source your-virtual-env/bin/activate
-(your-virtual-env) $ python manage.py runserver # or whatever you want to do
+(your-virtual-env) $ python manage.py runserver # or whatever you want to do e.g. pip install
 (your-virtual-env) $ deactivate
 $ # that thing in parenthesis is gone. we've left the virtual environment, yay
 ```
